@@ -4,6 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Derrick Sakawa | Portfolio</title>
+  <meta name="description" content="Derrick Sakawa — web developer, tech enthusiast, and aspiring ethical hacker. See projects, skills, and contact.">
+  <meta property="og:title" content="Derrick Sakawa | Portfolio">
+  <meta property="og:description" content="Web developer, tech enthusiast, and aspiring ethical hacker. Explore projects and contact.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://delta612.github.io/my-portfolio/">
+  <link rel="icon" href="favicon.ico">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,7 +19,10 @@
   <!-- Navigation -->
   <header>
     <nav>
-      <h1 class="logo">Derrick Sakawa</h1>
+      <div class="logo-container">
+        <img src="my pic.jpg" alt="Derrick Sakawa" class="nav-photo" loading="lazy">
+        <h1 class="logo">Derrick Sakawa</h1>
+      </div>
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#projects">Projects</a></li>
@@ -26,19 +35,34 @@
   <section class="hero">
     <div class="hero-content">
       <h2>Hello, I'm <span>Derrick Sakawa</span></h2>
-      <p>Tech enthusiast, aspiring ethical hacker & web developer.</p>
-      <a href="#projects" class="btn">View My Work</a>
+      <p class="lead">I build web experiences and explore ethical hacking, AI, and systems engineering.</p>
+      <div class="hero-ctas">
+        <a href="#projects" class="btn" aria-label="View projects">View My Work</a>
+        <a href="#contact" class="btn secondary" aria-label="Contact me">Contact</a>
+      </div>
     </div>
   </section>
 
   <!-- About Section -->
   <section id="about" class="section">
-    <h2>About Me</h2>
-    <p>
-      I am passionate about technology, web development, and cybersecurity. 
-      Currently exploring AI, networking, and investment studies while building 
-      practical projects to sharpen my skills.
-    </p>
+    <div class="container">
+      <h2>About Me</h2>
+      <div class="about-grid">
+        <div>
+          <p>
+            I am passionate about technology, web development, and cybersecurity. Currently exploring AI, networking, and investment studies while building practical projects to sharpen my skills.
+          </p>
+          <p>I'm focused on building secure, accessible, and performant web apps.</p>
+        </div>
+        <div>
+          <ul class="stats">
+            <li><strong>5+</strong> Projects</li>
+            <li><strong>Frontend</strong>, <strong>Backend</strong></li>
+            <li><strong>Always</strong> learning</li>
+          </ul>
+        </div>
+      </div>
+    </div>
   </section>
 
   <!-- Projects Section -->
@@ -56,6 +80,13 @@
       <div class="card">
         <h3>Food Sharing System</h3>
         <p>MySQL database + backend plan for food redistribution.</p>
+      </div> 
+      <div class="card extra-project">
+        <h3>Portfolio Website</h3>
+        <p>Personal portfolio website showcasing my projects and skills.</p>
+        <h4>My project links</h4>
+        <p><a href="https://delta612.github.io/my-portfolio/" target="_blank" rel="noopener noreferrer">Live site</a> • <a href="https://github.com/delta612/my-portfolio" target="_blank" rel="noopener noreferrer">Repo</a></p>
+        <p><a href="https://notella.fly.dev/" target="_blank" rel="noopener noreferrer">Notella (Live)</a></p>
       </div>
     </div>
   </section>
@@ -63,11 +94,27 @@
   <!-- Contact Section -->
   <section id="contact" class="section">
     <h2>Contact</h2>
-    <p>Email: <a href="deltasakawa@gmail.com">deltasakawa@gmail.com</a></p>
-    <p>LinkedIn: <a href="#">linkedin.com/in/delta</a></p>
-    <p>GitHub: <a href="#"></a>https://github.com/delta612</p>
-    <p>phone no: 0758979378</p>
-    
+    <p>Email: <a href="mailto:deltasakawa@gmail.com">deltasakawa@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/delta" target="_blank" rel="noopener noreferrer">linkedin.com/in/delta</a></p>
+    <p>GitHub: <a href="https://github.com/delta612" target="_blank" rel="noopener noreferrer">github.com/delta612</a></p>
+    <p>Phone: <a href="tel:+44758979378">0758979378</a></p>
+
+    <h3>Send a message</h3>
+    <form action="https://formspree.io/f/your-form-id" method="POST" class="contact-form" aria-label="Contact form">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="4" required></textarea>
+
+      <button type="submit" class="btn">Send</button>
+    </form>
+
+    <p><a href="Resume.pdf" download>Download Resume (PDF)</a></p>
+
   </section>
 
   <!-- Footer -->
@@ -76,3 +123,24 @@
   </footer>
 </body>
 </html>
+
+<style>
+.about-container {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: left;
+}
+.profile-photo {
+  width: 200px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ff1a1a;
+}
+.about-text h2 {
+  margin-top: 0;
+}
+</style>

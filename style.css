@@ -44,6 +44,18 @@ nav {
   font-weight: bold;
   color: #ff1a1a;
 }
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.nav-photo {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ff1a1a;
+}
 .nav-links {
   list-style: none;
   display: flex;
@@ -85,6 +97,63 @@ nav {
 }
 .btn:hover {
   background: #e60000;
+}
+.btn.secondary {
+  background: rgba(255,255,255,0.08);
+  margin-left: 0.5rem;
+}
+
+.hero .lead {
+  margin-top: 0.5rem;
+  color: #ffe6f0;
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-ctas {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+/* About grid */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 200px;
+  gap: 2rem;
+  align-items: start;
+}
+.stats {
+  list-style: none;
+  color: #fff;
+}
+.stats li {
+  margin-bottom: 0.5rem;
+}
+
+/* Contact form */
+.contact-form {
+  max-width: 600px;
+  margin: 1rem auto;
+  display: grid;
+  gap: 0.5rem;
+  text-align: left;
+}
+.contact-form input,
+.contact-form textarea {
+  padding: 0.6rem;
+  border-radius: 6px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.02);
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .about-grid { grid-template-columns: 1fr; }
+  .nav-links { display: none; }
+  .hero h2 { font-size: 2rem; }
 }
 
 /* Sections */
